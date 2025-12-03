@@ -1,0 +1,90 @@
+.footer {
+  background-color: var(--color-charcoal);
+  padding-top: var(--spacing-xl);
+  padding-bottom: var(--spacing-md);
+}
+
+.footerContent {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: var(--spacing-xl);
+  margin-bottom: var(--spacing-xl);
+}
+
+.footerBrand {
+  max-width: 400px;
+}
+
+.footerLogo {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-gold);
+  margin-bottom: var(--spacing-sm);
+  letter-spacing: 0.05em;
+}
+
+.footerTagline {
+  color: var(--color-gold-light);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.footerLinks {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+}
+
+.footerColumn h4 {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  color: var(--color-white);
+  margin-bottom: var(--spacing-sm);
+}
+
+.footerColumn ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footerColumn ul li {
+  margin-bottom: var(--spacing-xs);
+}
+
+.footerColumn ul li a {
+  color: var(--color-gold-light);
+  font-size: 0.95rem;
+  transition: color var(--transition-base);
+}
+
+.footerColumn ul li a:hover {
+  color: var(--color-gold);
+}
+
+.footerBottom {
+  padding-top: var(--spacing-md);
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+  text-align: center;
+}
+
+.footerBottom p {
+  color: var(--color-gold-light);
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .footerContent {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .footerLinks {
+    grid-template-columns: 1fr;
+  }
+}
+
+
