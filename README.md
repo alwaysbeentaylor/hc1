@@ -220,8 +220,7 @@ vercel --prod
 
 The project includes a `vercel.json` file with optimal settings:
 - Framework: Next.js (auto-detected)
-- Build command: `npm run build`
-- Region: Amsterdam (ams1) for optimal performance in Europe
+- Vercel will automatically select the best region for optimal performance
 
 ## 📄 License
 
