@@ -181,6 +181,48 @@ Edit CSS custom properties in `app/globals.css`:
 ### Fonts
 Fonts are configured in `app/layout.tsx` using `next/font`. To change fonts, update the imports and variable names.
 
+## 🚀 Deployment to Vercel
+
+This project is ready for deployment on Vercel. Follow these steps:
+
+### Automatic Deployment (Recommended)
+
+1. **Connect your GitHub repository to Vercel:**
+   - Go to [vercel.com](https://vercel.com) and sign in
+   - Click "Add New Project"
+   - Import the repository: `alwaysbeentaylor/hc1`
+   - Vercel will automatically detect Next.js
+
+2. **Configure Environment Variables:**
+   In your Vercel project settings, add these environment variables:
+   - `TELEGRAM_BOT_TOKEN` - Your Telegram bot token
+   - `TELEGRAM_CHAT_ID` - Your Telegram chat ID
+
+3. **Deploy:**
+   - Click "Deploy"
+   - Vercel will automatically build and deploy your site
+   - Your site will be live at `https://your-project.vercel.app`
+
+### Manual Deployment
+
+```bash
+# Install Vercel CLI
+npm i -g vercel
+
+# Deploy
+vercel
+
+# For production deployment
+vercel --prod
+```
+
+### Vercel Configuration
+
+The project includes a `vercel.json` file with optimal settings:
+- Framework: Next.js (auto-detected)
+- Build command: `npm run build`
+- Region: Amsterdam (ams1) for optimal performance in Europe
+
 ## 📄 License
 
 This project is private and proprietary.
